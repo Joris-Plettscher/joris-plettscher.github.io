@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fog, Oxidative Stress and the cAMP–Myelin Axis — Synthesis Layer</title>
+<style>
+  :root{
+    --bg:#fbfaf8; --panel:#ffffff; --ink:#191918; --quiet:#6f6b64; --line:#ded8cf;
+    --accent:#1f5f9e; --accent-soft:#e8f0f8; --tint:#f5f2ec; --warm:#9a5b1f; --warm-soft:#fbf1e6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#14140f; --panel:#1b1b17; --ink:#eceae4; --quiet:#a39d93; --line:#3a382f;
+           --accent:#7fb4e8; --accent-soft:#16283a; --tint:#201f1a; --warm:#d9a164; --warm-soft:#2a2016; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:16px/1.6 Georgia,"Iowan Old Style","Times New Roman",serif;}
+  .wrap{max-width:1120px;margin:0 auto;padding:48px 24px 96px}
+  header.top{border-bottom:2px solid var(--ink);padding-bottom:20px;margin-bottom:12px}
+  h1{font:700 30px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;margin:0 0 8px}
+  .sub{font:400 15px/1.5 system-ui,sans-serif;color:var(--quiet);margin:0}
+  h2{font:700 13px/1.3 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;
+     color:var(--accent);margin:64px 0 6px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+  h3{font:600 20px/1.3 system-ui,sans-serif;margin:34px 0 8px}
+  h4{font:600 15px/1.4 system-ui,sans-serif;margin:24px 0 6px}
+  p{margin:0 0 14px;max-width:72ch}
+  .lede{font-size:17px}
+  figure{margin:20px 0 8px;padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+  figure svg{display:block;width:100%;height:auto}
+  .cap{font:400 14px/1.55 system-ui,sans-serif;color:var(--quiet);margin:10px 0 0;max-width:none}
+  .cap b{color:var(--ink)}
+  .an{font:400 14px/1.6 system-ui,sans-serif;background:var(--warm-soft);border-left:3px solid var(--warm);
+      padding:10px 14px;border-radius:0 6px 6px 0;margin:14px 0;max-width:none}
+  .an b{color:var(--warm)}
+  .tpl{background:var(--accent-soft);border-left:3px solid var(--accent);padding:12px 16px;
+       border-radius:0 6px 6px 0;margin:14px 0;font:400 15px/1.6 system-ui,sans-serif;max-width:none}
+  .tpl b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+  .tpl ol{margin:4px 0 0 18px;padding:0}
+  .tpl li{margin:2px 0}
+  .scroll{overflow-x:auto;margin:16px 0 0}
+  table{border-collapse:collapse;width:100%;min-width:680px;
+        font:400 13.5px/1.5 system-ui,-apple-system,sans-serif;background:var(--panel)}
+  th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+  th{background:var(--tint);font-weight:600;font-size:12.5px;letter-spacing:.02em}
+  td:first-child,th:first-child{font-weight:600}
+  .take{font:400 14px/1.55 system-ui,sans-serif;margin:10px 0 0;padding-left:14px;
+        border-left:3px solid var(--ink);max-width:none}
+  .take b{letter-spacing:.06em;text-transform:uppercase;font-size:11.5px}
+  ul.plain{margin:8px 0 14px 0;padding-left:20px;max-width:72ch}
+  ul.plain li{margin:5px 0}
+  .figref{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:14px 0}
+  .figref h4{margin:0 0 4px}
+  .figref p{font:400 14px/1.55 system-ui,sans-serif;margin:0 0 6px;color:var(--quiet);max-width:none}
+  .figref ul{margin:6px 0 0 18px;padding:0;font:400 14px/1.6 system-ui,sans-serif}
+  .figref li{margin:3px 0}
+  .figref li b{color:var(--ink)}
+  ol.why{counter-reset:w;list-style:none;padding:0;margin:18px 0 0}
+  ol.why li{counter-increment:w;position:relative;padding:14px 16px 14px 56px;margin:0 0 12px;
+            background:var(--panel);border:1px solid var(--line);border-radius:10px;
+            font:400 16px/1.55 system-ui,sans-serif}
+  ol.why li::before{content:counter(w);position:absolute;left:16px;top:13px;width:26px;height:26px;
+    border-radius:50%;background:var(--accent);color:#fff;font:600 13px/26px system-ui,sans-serif;text-align:center}
+  .prob{font:600 15px/1.5 system-ui,sans-serif;margin:0 0 10px;max-width:none}
+  .prob span{color:var(--quiet);font-weight:400}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <h1>Fog, oxidative stress and the cAMP–myelin axis</h1>
+  <p class="sub">Synthesis layer · Kandel ch. 50 · Kandel ch. 64 · Schepers 2022 · Spaas 2021</p>
+</header>
+
+<h2>1 · Overview map</h2>
+<p class="lede">Three questions run through all four sources. <b>Q1</b> — what is lost, and why does it produce this symptom profile? <b>Q2</b> — why is it not repaired? <b>Q3</b> — where can the chain be pushed? Each node below is tagged with the question it answers.</p>
+
+<figure>
+<svg viewBox="0 0 1080 614" role="img" aria-label="Topic map of the four sources around three central questions">
+  <defs>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="var(--quiet)"/>
+    </marker>
+    <marker id="m-arrow-s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="var(--quiet)"/>
+    </marker>
+  </defs>
+
+  <text x="24" y="30" font-size="17" font-weight="700" fill="var(--ink)" font-family="system-ui, sans-serif">Why does function decline in the ageing or inflamed brain, and why does it not come back?</text>
+  <text x="24" y="54" font-size="12" fill="var(--quiet)" font-family="system-ui, sans-serif">Q1 what is lost · Q2 why repair fails · Q3 where to push</text>
+
+  <!-- spine arrows -->
+  <g fill="none" stroke="var(--quiet)" stroke-width="1.4">
+    <path d="M595 156V204" marker-end="url(#m-arrow)"/>
+    <path d="M595 276V324" marker-end="url(#m-arrow)"/>
+    <path d="M595 396V462" marker-end="url(#m-arrow)"/>
+  </g>
+  <text x="607" y="186" font-size="12" fill="var(--quiet)" font-family="system-ui, sans-serif">raise ROS and RCS</text>
+  <text x="607" y="306" font-size="12" fill="var(--quiet)" font-family="system-ui, sans-serif">sublethally block repair</text>
+  <text x="607" y="436" font-size="12" fill="var(--quiet)" font-family="system-ui, sans-serif">leaves the loss permanent</text>
+
+  <!-- left branch connectors -->
+  <g fill="none" stroke="var(--quiet)" stroke-width="1.4">
+    <path d="M354 290L430 346" marker-end="url(#m-arrow)"/>
+    <path d="M354 378L430 372" marker-end="url(#m-arrow)"/>
+    <path d="M189 312V342" marker-end="url(#m-arrow)" stroke-dasharray="4 3"/>
+    <path d="M189 462V414" marker-end="url(#m-arrow)"/>
+  </g>
+  <text x="400" y="292" font-size="12" fill="var(--quiet)" text-anchor="middle" font-family="system-ui, sans-serif">instance of</text>
+  <text x="392" y="362" font-size="12" fill="var(--quiet)" text-anchor="middle" font-family="system-ui, sans-serif">instance of</text>
+  <text x="199" y="332" font-size="12" fill="var(--quiet)" font-family="system-ui, sans-serif">same two-part failure</text>
+  <text x="199" y="442" font-size="12" fill="var(--quiet)" font-family="system-ui, sans-serif">bypasses both</text>
+
+  <!-- right branch connectors -->
+  <g fill="none" stroke="var(--quiet)" stroke-width="1.4">
+    <path d="M830 240H766" marker-end="url(#m-arrow)"/>
+    <path d="M830 360H766" marker-end="url(#m-arrow)"/>
+    <path d="M830 498H766" marker-end="url(#m-arrow)"/>
+  </g>
+  <text x="798" y="230" font-size="12" fill="var(--quiet)" text-anchor="middle" font-family="system-ui, sans-serif">lowers</text>
+  <text x="798" y="350" font-size="12" fill="var(--quiet)" text-anchor="middle" font-family="system-ui, sans-serif">releases</text>
+  <text x="798" y="488" font-size="12" fill="var(--quiet)" text-anchor="middle" font-family="system-ui, sans-serif">adds to</text>
+
+  <!-- SPINE NODES -->
+  <g font-family="system-ui, sans-serif">
+    <rect x="430" y="84" width="330" height="72" rx="8" fill="none" stroke="var(--line)" stroke-width="1.4"/>
+    <text x="446" y="108" font-size="13.5" font-weight="600" fill="var(--ink)">Drivers</text>
+    <text x="748" y="100" font-size="10" fill="var(--quiet)" text-anchor="end">Q2</text>
+    <text x="446" y="124" font-size="11.5" fill="var(--ink)">ageing programme (insulin–IGF, sirtuins)</text>
+    <text x="446" y="140" font-size="11.5" fill="var(--ink)">and neuroinflammation (microglia, Th1 cells)</text>
+
+    <rect x="430" y="204" width="330" height="72" rx="8" fill="none" stroke="var(--line)" stroke-width="1.4"/>
+    <text x="446" y="228" font-size="13.5" font-weight="600" fill="var(--ink)">Oxidative and carbonyl stress</text>
+    <text x="748" y="220" font-size="10" fill="var(--quiet)" text-anchor="end">Q2</text>
+    <text x="446" y="244" font-size="11.5" fill="var(--ink)">ROS → lipid peroxidation → RCS: the common</text>
+    <text x="446" y="260" font-size="11.5" fill="var(--ink)">currency of ageing, MS and neurodegeneration</text>
+
+    <rect x="430" y="324" width="330" height="72" rx="8" fill="var(--accent)" fill-opacity="0.12" stroke="var(--accent)" stroke-width="2"/>
+    <text x="446" y="348" font-size="13.5" font-weight="600" fill="var(--ink)">Repair fails</text>
+    <text x="748" y="340" font-size="10" fill="var(--quiet)" text-anchor="end">Q2</text>
+    <text x="446" y="364" font-size="11.5" fill="var(--ink)">a hostile environment outside, plus an</text>
+    <text x="446" y="380" font-size="11.5" fill="var(--ink)">intrinsic programme switched off inside</text>
+
+    <rect x="430" y="462" width="330" height="72" rx="8" fill="none" stroke="var(--line)" stroke-width="1.4"/>
+    <text x="446" y="486" font-size="13.5" font-weight="600" fill="var(--ink)">White-matter and synapse loss</text>
+    <text x="748" y="478" font-size="10" fill="var(--quiet)" text-anchor="end">Q1</text>
+    <text x="446" y="502" font-size="11.5" fill="var(--ink)">slowed, desynchronised conduction →</text>
+    <text x="446" y="518" font-size="11.5" fill="var(--ink)">fog → MCI → dementia</text>
+  </g>
+
+  <!-- LEFT NODES -->
+  <g font-family="system-ui, sans-serif">
+    <rect x="24" y="240" width="330" height="72" rx="8" fill="none" stroke="var(--line)" stroke-width="1.4"/>
+    <text x="40" y="264" font-size="13.5" font-weight="600" fill="var(--ink)">Axon injury and regeneration</text>
+    <text x="342" y="256" font-size="10" fill="var(--quiet)" text-anchor="end">Q2</text>
+    <text x="40" y="280" font-size="11.5" fill="var(--ink)">Kandel 50 · Nogo, MAG, OMgp, CSPG outside;</text>
+    <text x="40" y="296" font-size="11.5" fill="var(--ink)">GAP-43, cAMP, PTEN, SOCS3 inside</text>
+
+    <rect x="24" y="342" width="330" height="72" rx="8" fill="none" stroke="var(--line)" stroke-width="1.4"/>
+    <text x="40" y="366" font-size="13.5" font-weight="600" fill="var(--ink)">OPC differentiation block</text>
+    <text x="342" y="358" font-size="10" fill="var(--quiet)" text-anchor="end">Q2</text>
+    <text x="40" y="382" font-size="11.5" fill="var(--ink)">Spaas · fibronectin, debris, ROS outside;</text>
+    <text x="40" y="398" font-size="11.5" fill="var(--ink)">HDAC, DNMT, miRNA, mitochondria inside</text>
+
+    <rect x="24" y="462" width="330" height="72" rx="8" fill="none" stroke="var(--line)" stroke-width="1.4"/>
+    <text x="40" y="486" font-size="13.5" font-weight="600" fill="var(--ink)">Cell replacement</text>
+    <text x="342" y="478" font-size="10" fill="var(--quiet)" text-anchor="end">Q3</text>
+    <text x="40" y="502" font-size="11.5" fill="var(--ink)">Kandel 50 · iPS-derived OPCs, neuronal</text>
+    <text x="40" y="518" font-size="11.5" fill="var(--ink)">grafts, injury-induced neurogenesis</text>
+  </g>
+
+  <!-- RIGHT NODES -->
+  <g font-family="system-ui, sans-serif">
+    <rect x="830" y="204" width="226" height="72" rx="8" fill="var(--tint)" stroke="var(--line)" stroke-width="1.4"/>
+    <text x="846" y="228" font-size="13.5" font-weight="600" fill="var(--ink)">Exercise, diet, sleep</text>
+    <text x="1044" y="220" font-size="10" fill="var(--quiet)" text-anchor="end">Q3</text>
+    <text x="846" y="244" font-size="11.5" fill="var(--ink)">Kandel 64 · lower the load,</text>
+    <text x="846" y="260" font-size="11.5" fill="var(--ink)">supply substrate, consolidate</text>
+
+    <rect x="830" y="324" width="226" height="72" rx="8" fill="var(--tint)" stroke="var(--line)" stroke-width="1.4"/>
+    <text x="846" y="348" font-size="13.5" font-weight="600" fill="var(--ink)">Selective PDE4 block</text>
+    <text x="1044" y="340" font-size="10" fill="var(--quiet)" text-anchor="end">Q3</text>
+    <text x="846" y="364" font-size="11.5" fill="var(--ink)">Schepers · PDE4B dampens,</text>
+    <text x="846" y="380" font-size="11.5" fill="var(--ink)">PDE4D releases</text>
+
+    <rect x="830" y="462" width="226" height="72" rx="8" fill="none" stroke="var(--line)" stroke-width="1.4"/>
+    <text x="846" y="486" font-size="13.5" font-weight="600" fill="var(--ink)">Alzheimer disease</text>
+    <text x="1044" y="478" font-size="10" fill="var(--quiet)" text-anchor="end">Q1</text>
+    <text x="846" y="502" font-size="11.5" fill="var(--ink)">Kandel 64 · Aβ instigates,</text>
+    <text x="846" y="518" font-size="11.5" fill="var(--ink)">tau executes</text>
+  </g>
+</svg>
+<p class="cap"><b>Map 1.</b> The four sources meet at one node: the two repair failures they each study — a cut central axon and an arrested OPC — have the same two-part structure, a hostile environment outside and a switched-off programme inside, which is why the same kinds of lever (remove the load, release the brake, replace the cell) apply to both.</p>
+</figure>
+
+<h2>2 · Recurring principles</h2>
+<p class="lede">Five mechanisms appear in more than one topic or source. Each is stated once as an abstract template, then every instance is mapped onto it.</p>
+
+<h3>P1 · A level is set by make versus break</h3>
+<div class="tpl"><b>Template</b>
+<ol>
+<li>One enzyme or process produces a molecule.</li>
+<li>A second enzyme or process removes it.</li>
+<li>What the cell reads is the resulting <i>level and its duration</i>, not the production rate — so an intervention can act on either side, and a disease can arise from either side.</li>
+</ol></div>
+<div class="scroll">
+<table>
+<thead><tr><th>Instance</th><th>Made by</th><th>Removed by</th><th>What the level decides</th><th>Where it is pushed</th></tr></thead>
+<tbody>
+<tr><td>cAMP</td><td>adenylyl cyclase</td><td>PDE4, isoform-specific and compartmentalised</td><td>whether PKA reaches the nucleus and CREB transcribes — short-term change or structural change</td><td>cAMP analogues (dibutyryl-cAMP, 8-bromo-cAMP) raise it; roflumilast, A33, Gebr32a slow its removal</td></tr>
+<tr><td>Axonal NAD</td><td>NMNAT2, delivered by axonal transport</td><td>SARM1, held inhibited by NMNAT2</td><td>whether the axon keeps ATP high and Ca²⁺ low, or self-destructs</td><td>Wlds mislocalises NMNAT1 into the axon; SARM1 deletion spares the axon</td></tr>
+<tr><td>ROS and RCS</td><td>ETC leak at complexes I and III, NOX, iNOS/nNOS, peroxisomal β-oxidation, microglial burst</td><td>SOD1/2/3, GPX1, catalase, GSH, the Nrf2–ARE programme</td><td>differentiation signal, differentiation block, or OPC death</td><td>Nrf2 activators (Protandim, dimethyl fumarate) raise defence; PDE4B inhibition lowers phagocyte NO</td></tr>
+<tr><td>Glutathione</td><td>de novo synthesis, cysteine-limited; NADPH reduction of GSSG</td><td>reaction with O₂·⁻ and OH·; adduct formation with RCS, accelerated by GSTs</td><td>whether an OPC survives an oxidative load with its differentiation programme intact</td><td>NAC as a cysteine source; EAAT3-mediated cysteine transport</td></tr>
+<tr><td>Aβ</td><td>β-secretase (BACE1) then γ-secretase (presenilin) cleavage of APP</td><td>neprilysin, insulin-degrading enzyme, CSF/ISF bulk flow, LRP1 and RAGE transport</td><td>whether aggregation nucleates into plaques and cerebral amyloid angiopathy</td><td>β- and γ-secretase inhibitors on the production side; immunotherapy on the clearance side</td></tr>
+</tbody>
+</table>
+</div>
+<p class="take"><b>Takeaway</b><br>Every one of these is a level, not a rate — which is why "raise cAMP" and "inhibit PDE4" are not the same instruction, and why ApoE4 causes disease purely by shifting clearance and fibrillisation without changing how much Aβ is made.</p>
+<p class="an"><b>Analogy.</b> A bathtub with several taps and several drains: the water line, not the tap, is what matters, and plugging one drain raises only the part of the tub it served. <i>Breaks down:</i> water is shared across a tub, whereas cAMP pools really are separate — and an over-filled pool in the area postrema does not spill, it causes vomiting.</p>
+
+<h3>P2 · The default is off; progress means releasing a brake</h3>
+<div class="tpl"><b>Template</b>
+<ol>
+<li>A competent programme is present and able to run.</li>
+<li>An inhibitor actively holds it off.</li>
+<li>The triggering signal works by <i>removing the inhibitor</i>, not by adding drive — so the rate-limiting question is always "which brake", and adding drive alone achieves little.</li>
+</ol></div>
+<div class="scroll">
+<table>
+<thead><tr><th>System</th><th>Programme held off</th><th>The brake</th><th>How it is released</th><th>What adding drive alone achieves</th></tr></thead>
+<tbody>
+<tr><td>OPC maturation, intrinsic</td><td>the myelination programme — OLIG1/2, SOX10, MYRF</td><td>ID2, ID4, HES5, SOX5, SOX6, TCF4</td><td>HDAC-mediated silencing of the inhibitors; miR-219 repression of SOX6 and PDGFαR</td><td>little — this is the de-repression model; raised miR-219 does not rescue the block caused by raised miR-27a</td></tr>
+<tr><td>OPC maturation, in a lesion</td><td>the same programme</td><td>fibronectin and myelin debris in the matrix</td><td>PKA–CREB activation overrides fibronectin inhibition</td><td>growth factors alone leave the lesion unmyelinated</td></tr>
+<tr><td>Central axon regrowth, outside</td><td>the embryonic growth programme</td><td>Nogo, MAG, OMgp via NogoR/PirB/p75; CSPG via PTPσ — all converging on RhoA–ROCK</td><td>chondroitinase digests CSPG; blocking the shared RhoA–ROCK step</td><td>neurotrophin infusion improves growth but functional recovery stays minimal</td></tr>
+<tr><td>Central axon regrowth, inside</td><td>JAK/STAT growth programme</td><td>SOCS3 blocking CNTF at GP130</td><td>SOCS3 deletion lets <i>ambient</i> CNTF work</td><td>CNTF with SOCS3 intact does little</td></tr>
+<tr><td>Anabolic growth state</td><td>mTOR-driven metabolism required for regeneration</td><td>PTEN</td><td>PTEN deletion</td><td>—</td></tr>
+</tbody>
+</table>
+</div>
+<p class="take"><b>Takeaway</b><br>Two brakes released beat one brake released harder: the SOCS3 + PTEN double mutant regenerates far better than either single mutant because the two gate different signals — the general argument behind every combination proposed in this material.</p>
+<p class="an"><b>Analogy.</b> A car parked on a hill with the engine running: pressing the accelerator does nothing while the handbrake is on. <i>Breaks down:</i> there are several independent handbrakes here, inside and outside the cell — and releasing all of them is not purely good, since the same stabilising brakes are what keep a mature circuit from rearranging.</p>
+
+<h3>P3 · Dose, duration and site flip the sign</h3>
+<div class="tpl"><b>Template</b>
+<ol>
+<li>Brief or local exposure to a mediator is a <i>signal</i> that switches on an adaptive programme.</li>
+<li>Sustained or misplaced exposure to the same mediator damages the machinery it was signalling to.</li>
+<li>So the molecule appears in the sources as both cause and cure, and no claim about it is complete without dose, duration and compartment.</li>
+</ol></div>
+<div class="scroll">
+<table>
+<thead><tr><th>Mediator</th><th>Helpful form</th><th>Harmful form</th><th>What decides</th><th>Consequence</th></tr></thead>
+<tbody>
+<tr><td>ROS, by dose</td><td>transient and NOX-derived: NMDA activation drives OPC differentiation through ROS, and H₂O₂ alone raises OLIG2 and MBP via PKC and NOX3/5</td><td>chronic and sublethal blocks differentiation without killing; high kills</td><td>dose, duration, source</td><td>the level operating in disease is the sublethal one — the OPC pool is not depleted even in chronic lesions</td></tr>
+<tr><td>ROS, by site</td><td>in circulating immune cells: activates Tregs, limits T-cell proliferation, dampens disease</td><td>in CNS parenchyma: tissue injury, greatest in oligodendroglia</td><td>where it is produced</td><td>a systemic antioxidant can cancel a useful peripheral effect while treating the central one</td></tr>
+<tr><td>AMPK</td><td>acute activation (metformin) rejuvenates aged OPCs and improves remyelination, partly cell-intrinsically</td><td>sustained activation inhibits ACC1/2, HMGCR, SREBP1/2 and mTORC1 — the pathways myelination needs</td><td>duration</td><td>whether to activate or inhibit AMPK in OPCs is openly disputed</td></tr>
+<tr><td>Scarring and inflammation</td><td>limits the size of the injury, re-establishes the blood–brain barrier, reduces inflammation</td><td>CSPG plus a mechanical barrier blocks regeneration</td><td>timing after injury</td><td>prednisolone helps only if given before the scar forms</td></tr>
+<tr><td>Myelin</td><td>stabilises circuits once critical-period remodelling is complete</td><td>when it breaks down it exposes Nogo, MAG and OMgp, and it prevents large-scale rearrangement</td><td>whether the circuit needs stability or change</td><td>the Faustian bargain: recuperative power traded for precisely wired circuits</td></tr>
+</tbody>
+</table>
+</div>
+<p class="take"><b>Takeaway</b><br>None of these agents has a sign of its own; stating dose, duration and compartment <i>is</i> stating the mechanism, and an experiment that omits them cannot be interpreted.</p>
+
+<h3>P4 · Selectivity comes from place, not from the molecule</h3>
+<div class="tpl"><b>Template</b>
+<ol>
+<li>A messenger or enzyme family is shared by many cell types, so acting on it acts everywhere.</li>
+<li>Different cells express different isoforms, anchors or regional distributions, which turn one messenger into several separate pools.</li>
+<li>A drug aimed at the isoform rather than the messenger can therefore act in one cell and spare another.</li>
+</ol></div>
+<div class="scroll">
+<table>
+<thead><tr><th>Shared element</th><th>The separate pools</th><th>How they were told apart</th><th>What the selectivity buys</th></tr></thead>
+<tbody>
+<tr><td>cAMP</td><td>PDE4B in monocytes and microglia; PDE4D1/2 and PDE4D6 in OPCs; the long PDE4D7 in area postrema neurons</td><td>laser capture microdissection plus isoform qPCR on human tissue, then CRISPR-Cas9 knockdown of each isoform's unique N-terminus</td><td>anti-inflammatory and pro-remyelinating effects without emesis — the isoforms that drive differentiation are the ones the emetic zone lacks</td></tr>
+<tr><td>PDE4 enzyme architecture</td><td>long (UCR1 + UCR2), short (UCR2 only), supershort (truncated UCR2); the unique N-terminus sets intracellular localisation</td><td>sequence and expression analysis</td><td>different biological roles in different compartments of the same cell</td></tr>
+<tr><td>Oxidative stress</td><td>immune compartment versus CNS parenchyma</td><td>site of production</td><td>explains why ROS can dampen autoimmunity and damage tissue in the same animal</td></tr>
+<tr><td>Alzheimer lesions</td><td>tangles concentrate in entorhinal cortex, hippocampus and nucleus basalis; plaques distribute differently (Kandel fig. 64–10)</td><td>regional histology</td><td>explains the symptom order — episodic memory first, attention next — and the contrast with the frontostriatal pattern of normal ageing</td></tr>
+</tbody>
+</table>
+</div>
+<p class="take"><b>Takeaway</b><br>"Which molecule" is rarely the therapeutic question in this material; "which pool of it" is — and the PDE4D story is the worked example of answering that question experimentally rather than assuming it.</p>
+
+<h3>P5 · The evidence ladder: present → necessary → sufficient → functional → behavioural</h3>
+<div class="tpl"><b>Template</b>
+<ol>
+<li>Show the element is there in the right cell.</li>
+<li>Remove it and show the process fails (necessity).</li>
+<li>Supply or amplify it and show the process runs (sufficiency).</li>
+<li>Show the tissue works better, not just looks better.</li>
+<li>Show the animal or person behaves better.</li>
+</ol></div>
+<div class="scroll">
+<table>
+<thead><tr><th>Claim</th><th>Present</th><th>Necessary</th><th>Sufficient</th><th>Functional</th><th>Behavioural</th></tr></thead>
+<tbody>
+<tr><td>PDE4D isoforms gate OPC differentiation</td><td>LCM + qPCR of human MS-lesion OPCs (fig. 5)</td><td>CRISPR knockdown of pde4d1/2 or pde4d6 raises MBP⁺ cells (fig. 5)</td><td>Gebr32a raises sheath number and length in mouse and human iPSC-derived OPCs (figs. 1, 3)</td><td>lower g-ratio, more myelinated axons, shorter VEP latency (fig. 4)</td><td>object location task recovers (fig. 4)</td></tr>
+<tr><td>Aβ instigates Alzheimer disease</td><td>plaques in the AD brain (figs. 64–9, 64–15)</td><td>not testable in humans</td><td>APP locus duplication and the Swedish mutation raise Aβ and cause AD</td><td>mutant APP mice: plaques, dystrophic neurites, impaired transmission</td><td>spatial and episodic-like deficits; immunisation preserves performance (fig. 64–17)</td></tr>
+<tr><td>Double-strand break repair is needed for myelination</td><td>8-oxoG accumulates more in OPCs than in oligodendrocytes or axons</td><td><i>Nbn</i> (NBS1) inactivation → hypomyelination and failed differentiation</td><td>mitochondrial OGG1 enhancement improves repair and survival</td><td>mtDNA breaks in oligodendrocytes alone produce MS-like demyelination (PLP:mtPstI)</td><td>not shown</td></tr>
+<tr><td>Adult neurogenesis matters</td><td>labelled new granule cells integrate (fig. 50–12)</td><td>preventing it degrades hippocampal and olfactory behaviours</td><td>enrichment and raised physical activity increase it</td><td>new cells extend processes and form synapses</td><td>behaviour degraded when prevented</td></tr>
+</tbody>
+</table>
+</div>
+<p class="take"><b>Takeaway</b><br>A claim is only as strong as its highest rung — and of these, only the PDE4D case climbs all five, which is why it can assert a therapeutic mechanism rather than an association.</p>
+
+<h2>3 · Contrast tables</h2>
+<p class="lede">Pairs and groups that are easy to collapse into each other, separated along the dimensions that actually distinguish them.</p>
+
+<h3>T1 · The three PDE4 compounds</h3>
+<div class="scroll">
+<table>
+<thead><tr><th>Dimension</th><th>Roflumilast</th><th>A33</th><th>Gebr32a</th></tr></thead>
+<tbody>
+<tr><td>Target</td><td>all PDE4 subtypes (pan)</td><td>PDE4B</td><td>PDE4D</td></tr>
+<tr><td>Cells it acts in</td><td>immune cells, oligodendroglia, area postrema neurons</td><td>monocytes, macrophages, microglia, endothelium</td><td>OPCs and oligodendrocytes</td></tr>
+<tr><td>Does</td><td>both arms: suppresses inflammation and promotes differentiation and remyelination</td><td>lowers phagocyte NO, pathogenic IFNγ⁺ T cells and inflammatory monocytes; raises Arg1⁺ macrophages and Il-27; lowers ICAM-1</td><td>raises MBP⁺ cells, sheath number and length, CC1⁺ oligodendrocytes; lowers g-ratio and VEP latency</td></tr>
+<tr><td>Does <i>not</i> do</td><td>—</td><td>does not enhance OPC differentiation at all</td><td>does not alter inflammation; no effect on acute EAE</td></tr>
+<tr><td>Effective phase (EAE)</td><td>both acute and chronic</td><td>acute inflammatory phase only; no longer effective after washout in the chronic stage</td><td>chronic phase only</td></tr>
+<tr><td>Emesis surrogates</td><td>shortens xylazine/ketamine anaesthesia and raises area postrema firing</td><td>neither, at any dose tested</td><td>neither, at any dose tested</td></tr>
+</tbody>
+</table>
+</div>
+<p class="cap"><b>Table T1.</b> The same second messenger, raised in three different places, gives three different drugs — and the only one that covers both disease phases is the only one that also reaches the vomiting centre.</p>
+
+<h3>T2 · Oxidative versus carbonyl stress</h3>
+<div class="scroll">
+<table>
+<thead><tr><th>Dimension</th><th>ROS and RNS</th><th>RCS (reactive carbonyl species)</th></tr></thead>
+<tbody>
+<tr><td>Species</td><td>superoxide, nitric oxide, hydroxyl radical, peroxynitrite; non-radical H₂O₂</td><td>HNE and acrolein (α,β-unsaturated aldehydes), methylglyoxal (keto aldehyde), malondialdehyde and glyoxal (dialdehydes)</td></tr>
+<tr><td>Origin</td><td>made directly: ETC leak, NOX, NOS, microglial burst</td><td>made indirectly: end products of the lipid peroxidation chain on membrane PUFAs</td></tr>
+<tr><td>Half-life</td><td>many under one second</td><td>hours to days</td></tr>
+<tr><td>Range</td><td>acts where it is made</td><td>diffuses out of the cell of origin</td></tr>
+<tr><td>Main damage</td><td>base oxidation (8-oxoG), strand breaks, direct oxidation of signalling proteins</td><td>adducts with phospholipids, DNA, and His, Cys, Lys and Arg residues; alkylation of HDACs</td></tr>
+<tr><td>Countered by</td><td>SOD, catalase, GPX1, the Nrf2–ARE programme</td><td>GSH adduct formation accelerated by GSTs; carbonyl quenchers such as carnosine and aminoguanidine</td></tr>
+</tbody>
+</table>
+</div>
+<p class="cap"><b>Table T2.</b> The radicals do the initiating and the aldehydes do the travelling, which is why a defence aimed only at radicals leaves the longer-lived, longer-range arm of the damage untouched.</p>
+
+<h3>T3 · Three ways an OPC could fail — and which one the disease shows</h3>
+<div class="scroll">
+<table>
+<thead><tr><th>Dimension</th><th>OPC death</th><th>OPC pool exhaustion</th><th>Differentiation block</th></tr></thead>
+<tbody>
+<tr><td>What happens</td><td>high ROS kills the cell</td><td>the progenitor reservoir is used up</td><td>the cell lives, proliferates and migrates, but stops before maturing</td></tr>
+<tr><td>Predicts</td><td>few OPCs, visible cell death in lesions</td><td>few OPCs, no replacement left</td><td>OPCs abundant, oligodendrocytes missing</td></tr>
+<tr><td>Observed?</td><td>in vitro at high ROS only; extensive OPC death is not a feature of neurodegeneration</td><td>no — the pool is not depleted even in chronically demyelinated MS lesions</td><td>yes — OPCs abundant in lesions, remyelination limited and mistargeted</td></tr>
+<tr><td>Implied ROS level</td><td>lethal</td><td>—</td><td>sublethal, which is what disease delivers</td></tr>
+<tr><td>Right therapeutic aim</td><td>survival (cytoprotection)</td><td>cell supply (transplantation)</td><td>maturation — lift the block</td></tr>
+</tbody>
+</table>
+</div>
+<p class="cap"><b>Table T3.</b> The presence of a healthy, non-depleted progenitor pool inside a chronic lesion is the single observation that selects maturation, not survival or supply, as the target.</p>
+
+<h3>T4 · Normal ageing, preclinical AD, MCI and dementia</h3>
+<div class="scroll">
+<table>
+<thead><tr><th>Dimension</th><th>Normal ageing</th><th>Preclinical AD</th><th>MCI</th><th>Dementia</th></tr></thead>
+<tbody>
+<tr><td>What it is</td><td>a trajectory</td><td>a pathological stage, pre-symptomatic</td><td>a syndrome, not a diagnosis</td><td>a syndrome, not a diagnosis</td></tr>
+<tr><td>Cognition</td><td>working and declarative memory, visuospatial ability, fluency and speed decline; vocabulary and comprehension spared</td><td>normal</td><td>memory loss beyond ageing, noticeable to others; daily life mostly preserved</td><td>memory plus other domains impaired enough to disrupt social and occupational function</td></tr>
+<tr><td>Structural basis</td><td>synapse, spine and white-matter loss with minimal neuronal loss</td><td>Aβ plaques accumulating; then tau, inflammation, oxidative stress, falling connectivity, early atrophy</td><td>enough neuronal and synaptic dysfunction to cross the detection threshold</td><td>tangles, cell death, atrophy, strong neuroinflammation</td></tr>
+<tr><td>Circuits implicated</td><td>frontostriatal, prefrontal and temporal white matter</td><td>neocortical Aβ, then medial temporal tau</td><td>medial temporal cortex and hippocampus on MRI</td><td>entorhinal cortex, hippocampus, neocortex, nucleus basalis</td></tr>
+<tr><td>Causes</td><td>one trajectory, many modifiers</td><td>AD only</td><td>about half AD; also depression, over-medication, stroke, Lewy body and metabolic disease</td><td>AD most common; then cerebrovascular disease, Parkinson/Lewy body, frontotemporal, trauma, B12, thyroid</td></tr>
+<tr><td>Biomarker state</td><td>—</td><td>amyloid PET positive, CSF Aβ42 falling</td><td>amyloid near its peak; tau and atrophy rising</td><td>tau and atrophy track severity</td></tr>
+</tbody>
+</table>
+</div>
+<p class="cap"><b>Table T4.</b> Severity, cause and pathology are three independent axes here: the same cognitive level can be reached by a vascular, a degenerative or a reversible route, which is why MCI is worked up rather than treated.</p>
+
+<h3>T5 · Aβ and plaques versus tau and tangles</h3>
+<div class="scroll">
+<table>
+<thead><tr><th>Dimension</th><th>Aβ / amyloid plaques</th><th>Tau / neurofibrillary tangles</th></tr></thead>
+<tbody>
+<tr><td>Location</td><td>extracellular, plus arteriole walls in cerebral amyloid angiopathy</td><td>intracellular — cell bodies and dendrites, plus neuropil threads</td></tr>
+<tr><td>Normal counterpart</td><td>a constitutive cleavage product of APP</td><td>a soluble microtubule-stabilising protein serving axonal transport</td></tr>
+<tr><td>What goes wrong</td><td>the β/γ route and the Aβ42 fraction rise, or clearance falls → nucleation into β-pleated sheet fibrils</td><td>hyperphosphorylation detaches it from microtubules → paired helical filaments</td></tr>
+<tr><td>Correlation with symptoms</td><td>poor — deposition nearly peaks by MCI</td><td>good — number and distribution of tangles track progression</td></tr>
+<tr><td>Timing</td><td>first, roughly fifteen years before decline</td><td>later, several years before decline; appears in entorhinal cortex before plaques do there</td></tr>
+<tr><td>Genetic proof</td><td>APP, PSEN1, PSEN2 mutations and APP duplication cause AD</td><td>no tau mutation causes AD — but tau mutations cause FTDP-17 without any Aβ</td></tr>
+<tr><td>Spread</td><td>deposition in place; promotes the spread of tau</td><td>prion-like, cell to cell, possibly trans-synaptically through extracellular space</td></tr>
+<tr><td>Measured by</td><td>amyloid PET (PIB, florbetapir); CSF Aβ42 <i>falls</i></td><td>tau PET; CSF total and phospho-tau <i>rise</i></td></tr>
+</tbody>
+</table>
+</div>
+<p class="cap"><b>Table T5.</b> One lesion starts the disease and the other paces it, which is why the marker that diagnoses earliest is the one least able to say how fast the patient is declining.</p>
+
+<h3>T6 · Why repair fails: the same two-part answer in two cell types</h3>
+<div class="scroll">
+<table>
+<thead><tr><th>Dimension</th><th>Central axon (Kandel 50)</th><th>OPC (Spaas, Schepers)</th></tr></thead>
+<tbody>
+<tr><td>What should happen</td><td>regrow the axon and re-form synapses</td><td>mature into a myelinating oligodendrocyte</td></tr>
+<tr><td>Hostile environment</td><td>Nogo, MAG, OMgp exposed by myelin breakdown; CSPG from reactive astrocytes; scarce laminin and trophic factors</td><td>fibronectin in the demyelinated lesion; myelin debris from damaged oligodendrocytes; ROS, RCS and NO from microglia and macrophages</td></tr>
+<tr><td>Intrinsic programme switched off</td><td>GAP-43 and cAMP decline with maturity; PTEN inhibits mTOR; SOCS3 blocks JAK/STAT</td><td>HDAC activity, DNMT1, miR-219 and mitochondrial biogenesis all disturbed; DNA repair capacity falls with age</td></tr>
+<tr><td>Experiment isolating the environment</td><td>peripheral nerve grafts let central axons grow centimetres; optic nerve inserted into a peripheral nerve suppresses its regeneration</td><td>fibronectin substrate blocks myelin membrane formation; the neuron-free microfiber assay removes the environment entirely</td></tr>
+<tr><td>Experiment isolating the cell</td><td>conditioning lesion; SOCS3 and PTEN deletion; central axons grow less well than peripheral axons on the same path</td><td>CRISPR knockdown of pde4d1/2 and pde4d6; low-dose rotenone blocks differentiation without touching viability or ATP</td></tr>
+<tr><td>Release used</td><td>chondroitinase, Rho/ROCK block, cAMP elevation, SOCS3 + PTEN deletion</td><td>PKA–CREB activation (overrides fibronectin), PDE4D inhibition, Nrf2 activation, metformin</td></tr>
+<tr><td>Fallback if release fails</td><td>graft neurons or progenitors; exploit spontaneous rewiring through propriospinal detours</td><td>transplant iPS-derived OPCs to remyelinate directly</td></tr>
+</tbody>
+</table>
+</div>
+<p class="cap"><b>Table T6.</b> Read down the columns and the two literatures are about different cells; read across the rows and they are the same experiment run twice, which is why cAMP appears as the release in both.</p>
+
+<h3>T7 · Which direction counts as improvement</h3>
+<div class="scroll">
+<table>
+<thead><tr><th>Readout</th><th>Better is</th><th>Why that direction</th></tr></thead>
+<tbody>
+<tr><td>g-ratio (axon diameter ÷ fibre diameter)</td><td>lower</td><td>a thicker sheath around the same axon makes the denominator larger</td></tr>
+<tr><td>VEP latency</td><td>lower</td><td>the signal reaches visual cortex sooner when the tract is better myelinated</td></tr>
+<tr><td>MBP⁺ area, CC1⁺ counts, myelinated axon fraction</td><td>higher</td><td>more myelin protein, more mature oligodendrocytes, more axons covered</td></tr>
+<tr><td>Object location discrimination index d2</td><td>higher, and significantly above zero</td><td>d2 at zero means no preference for the moved object, i.e. no memory</td></tr>
+<tr><td>Clinical EAE score</td><td>lower</td><td>the 0–5 scale counts disability</td></tr>
+<tr><td>Xylazine/ketamine anaesthesia duration</td><td>unchanged</td><td>a <i>shortened</i> anaesthesia is the emesis surrogate, so no change is the safe result</td></tr>
+<tr><td>CSF Aβ42</td><td>higher</td><td>it falls when Aβ is being deposited in the brain — the counterintuitive one</td></tr>
+<tr><td>CSF total and phospho-tau</td><td>lower</td><td>they rise with neurodegeneration and tau aggregation</td></tr>
+<tr><td>Fractional anisotropy (DTI)</td><td>higher</td><td>it falls as white matter microstructure degrades</td></tr>
+</tbody>
+</table>
+</div>
+<p class="cap"><b>Table T7.</b> Four of these nine improve by going down and two by staying flat, so the sign of a result is a fact about the assay, not about the biology.</p>
+
+<h2>4 · Functional diagrams</h2>
+
+<h3>D1 · Two opposite jobs for one messenger</h3>
+<p class="prob"><b>The problem this solves:</b> <span>one second messenger has to calm the immune cell and wake the progenitor, while leaving the brainstem's vomiting trigger alone.</span></p>
+
+<figure>
+<svg viewBox="0 0 1080 430" role="img" aria-label="Three separate cAMP pools, three drains, and which disease phase each arm acts in">
+  <defs>
+    <marker id="d1-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="var(--quiet)"/>
+    </marker>
+  </defs>
+
+  <rect x="344" y="40" width="322" height="360" rx="12" fill="none" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="505" y="32" font-size="12" fill="var(--quiet)" text-anchor="middle" font-family="system-ui, sans-serif">roflumilast plugs all three drains</text>
+
+  <g fill="none" stroke="var(--quiet)" stroke-width="1.4">
+    <path d="M264 200L356 102" marker-end="url(#d1-arrow)"/>
+    <path d="M264 220H356" marker-end="url(#d1-arrow)"/>
+    <path d="M264 240L356 338" marker-end="url(#d1-arrow)"/>
+    <path d="M650 100H722" marker-end="url(#d1-arrow)"/>
+    <path d="M650 220H722" marker-end="url(#d1-arrow)"/>
+    <path d="M650 340H722" marker-end="url(#d1-arrow)"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="12" fill="var(--quiet)" text-anchor="middle">
+    <text x="300" y="132" text-anchor="end">inflammation</text>
+    <text x="312" y="212">differentiation</text>
+    <text x="300" y="318" text-anchor="end">emesis</text>
+    <text x="686" y="92">works in</text>
+    <text x="686" y="212">works in</text>
+    <text x="686" y="332">sets</text>
+  </g>
+
+  <g font-family="system-ui, sans-serif">
+    <rect x="24" y="176" width="240" height="88" rx="8" fill="var(--accent)" fill-opacity="0.12" stroke="var(--accent)" stroke-width="2"/>
+    <text x="40" y="200" font-size="13.5" font-weight="600" fill="var(--ink)">cAMP</text>
+    <text x="40" y="216" font-size="11.5" fill="var(--ink)">the shared messenger: PKA →</text>
+    <text x="40" y="232" font-size="11.5" fill="var(--ink)">CREB → transcription, in every</text>
+    <text x="40" y="248" font-size="11.5" fill="var(--ink)">cell type to the right</text>
+
+    <rect x="360" y="56" width="290" height="88" rx="8" fill="none" stroke="var(--line)" stroke-width="1.4"/>
+    <text x="376" y="80" font-size="13.5" font-weight="600" fill="var(--ink)">PDE4B — monocytes, microglia</text>
+    <text x="376" y="96" font-size="11.5" fill="var(--ink)">the drain to plug to calm inflammation:</text>
+    <text x="376" y="112" font-size="11.5" fill="var(--ink)">less NO, fewer Th1 cells, more Arg1</text>
+    <text x="376" y="128" font-size="11.5" fill="var(--quiet)">plugged by A33</text>
+
+    <rect x="360" y="176" width="290" height="88" rx="8" fill="none" stroke="var(--line)" stroke-width="1.4"/>
+    <text x="376" y="200" font-size="13.5" font-weight="600" fill="var(--ink)">PDE4D1/2 and D6 — OPCs</text>
+    <text x="376" y="216" font-size="11.5" fill="var(--ink)">the drain to plug so differentiation runs:</text>
+    <text x="376" y="232" font-size="11.5" fill="var(--ink)">more sheaths, lower g-ratio, shorter VEP</text>
+    <text x="376" y="248" font-size="11.5" fill="var(--quiet)">plugged by Gebr32a</text>
+
+    <rect x="360" y="296" width="290" height="88" rx="8" fill="none" stroke="var(--line)" stroke-width="1.4" stroke-dasharray="6 3"/>
+    <text x="376" y="320" font-size="13.5" font-weight="600" fill="var(--ink)">PDE4D7 — area postrema neurons</text>
+    <text x="376" y="336" font-size="11.5" fill="var(--ink)">the drain to leave open: plugging it raises</text>
+    <text x="376" y="352" font-size="11.5" fill="var(--ink)">firing in the emetic trigger zone</text>
+    <text x="376" y="368" font-size="11.5" fill="var(--quiet)">plugged by roflumilast → emesis</text>
+
+    <rect x="726" y="64" width="330" height="72" rx="8" fill="var(--tint)" stroke="var(--line)" stroke-width="1.4"/>
+    <text x="742" y="88" font-size="13.5" font-weight="600" fill="var(--ink)">Acute phase</text>
+    <text x="742" y="104" font-size="11.5" fill="var(--ink)">inflammation is rate-limiting, so the PDE4B</text>
+    <text x="742" y="120" font-size="11.5" fill="var(--ink)">arm lowers scores and preserves memory</text>
+
+    <rect x="726" y="184" width="330" height="72" rx="8" fill="var(--tint)" stroke="var(--line)" stroke-width="1.4"/>
+    <text x="742" y="208" font-size="13.5" font-weight="600" fill="var(--ink)">Chronic phase</text>
+    <text x="742" y="224" font-size="11.5" fill="var(--ink)">repair is rate-limiting, so the PDE4D arm</text>
+    <text x="742" y="240" font-size="11.5" fill="var(--ink)">lowers scores, raises MBP, lowers g-ratio</text>
+
+    <rect x="726" y="304" width="330" height="72" rx="8" fill="var(--tint)" stroke="var(--line)" stroke-width="1.4"/>
+    <text x="742" y="328" font-size="13.5" font-weight="600" fill="var(--ink)">The dose ceiling</text>
+    <text x="742" y="344" font-size="11.5" fill="var(--ink)">plugging all three works in both phases</text>
+    <text x="742" y="360" font-size="11.5" fill="var(--ink)">and is emetic in both</text>
+  </g>
+</svg>
+<p class="cap"><b>Diagram D1.</b> Three cell types share one messenger but drain it with different isoforms, so the therapeutic question is which drain to plug and when — and the phase reversal after washout in EAE is the experiment that proves the two arms are genuinely separate.</p>
+</figure>
+
+<h3>D2 · One axon, four literatures</h3>
+<p class="prob"><b>The problem this solves:</b> <span>the four sources each describe a different part of the same white-matter unit, and none of them draws the unit.</span></p>
+
+<figure>
+<svg viewBox="0 0 1080 440" role="img" aria-label="One myelinated axon with the part each source studies and the role of each part">
+  <defs>
+    <marker id="d2-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="var(--quiet)"/>
+    </marker>
+  </defs>
+
+  <!-- leaders -->
+  <g fill="none" stroke="var(--quiet)" stroke-width="1" stroke-dasharray="3 3">
+    <path d="M184 112L150 222"/>
+    <path d="M540 112L578 158"/>
+    <path d="M896 112L906 232"/>
+    <path d="M184 340L213 264"/>
+    <path d="M540 340L464 318"/>
+    <path d="M896 340L772 272"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="12" fill="var(--quiet)">
+    <text x="178" y="168" text-anchor="end">transports</text>
+    <text x="530" y="142" text-anchor="end">renews</text>
+    <text x="918" y="178">stores</text>
+    <text x="190" y="300" text-anchor="end">self-destructs</text>
+    <text x="560" y="332">drives</text>
+    <text x="820" y="312" text-anchor="end">insulates</text>
+  </g>
+
+  <!-- neuron glyph -->
+  <g>
+    <line x1="184" y1="250" x2="900" y2="250" stroke="var(--line)" stroke-width="10" stroke-linecap="round"/>
+    <g stroke="var(--quiet)" stroke-width="2" fill="none">
+      <path d="M120 232L92 210"/><path d="M116 250H86"/><path d="M120 268L92 290"/>
+    </g>
+    <ellipse cx="150" cy="250" rx="34" ry="26" fill="var(--tint)" stroke="var(--quiet)" stroke-width="1.6"/>
+    <rect x="230" y="232" width="110" height="36" rx="18" fill="var(--tint)" stroke="var(--quiet)" stroke-width="1.4"/>
+    <rect x="380" y="232" width="110" height="36" rx="18" fill="var(--tint)" stroke="var(--quiet)" stroke-width="1.4"/>
+    <rect x="700" y="232" width="110" height="36" rx="18" fill="var(--tint)" stroke="var(--quiet)" stroke-width="1.4"/>
+    <circle cx="906" cy="250" r="16" fill="var(--tint)" stroke="var(--quiet)" stroke-width="1.6"/>
+    <path d="M934 228V272" stroke="var(--quiet)" stroke-width="3" stroke-linecap="round"/>
+    <g stroke="var(--accent)" stroke-width="1.6" fill="none">
+      <path d="M580 190L600 232"/><path d="M580 160V146"/><path d="M566 168L548 156"/>
+    </g>
+    <circle cx="580" cy="175" r="15" fill="var(--accent)" fill-opacity="0.14" stroke="var(--accent)" stroke-width="1.6"/>
+    <g stroke="var(--quiet)" stroke-width="1.6" fill="none">
+      <path d="M450 296V284"/><path d="M450 320V332"/><path d="M438 308H426"/><path d="M462 308H474"/>
+      <path d="M441 299L432 290"/><path d="M459 317L468 326"/>
+    </g>
+    <circle cx="450" cy="308" r="12" fill="var(--tint)" stroke="var(--quiet)" stroke-width="1.6"/>
+  </g>
+
+  <!-- internal relations -->
+  <g fill="none" stroke="var(--accent)" stroke-width="1.4">
+    <path d="M466 298L566 190" marker-end="url(#d2-arrow)"/>
+    <path d="M596 202L638 234" marker-end="url(#d2-arrow)" stroke-dasharray="4 3"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="12" fill="var(--accent)">
+    <text x="512" y="222" text-anchor="end">arrests</text>
+    <text x="650" y="214">would rebuild</text>
+  </g>
+  <text x="800" y="222" font-size="12" fill="var(--quiet)" text-anchor="middle" font-family="system-ui, sans-serif">delivers spikes on time</text>
+  <text x="595" y="292" font-size="12" fill="var(--quiet)" text-anchor="middle" font-family="system-ui, sans-serif">demyelinated stretch</text>
+
+  <!-- cards -->
+  <g font-family="system-ui, sans-serif">
+    <rect x="24" y="40" width="320" height="72" rx="8" fill="none" stroke="var(--line)" stroke-width="1.4"/>
+    <text x="40" y="64" font-size="13.5" font-weight="600" fill="var(--ink)">Cell body · Kandel 64</text>
+    <text x="40" y="80" font-size="11.5" fill="var(--ink)">where tau detaches from microtubules and</text>
+    <text x="40" y="96" font-size="11.5" fill="var(--ink)">transport, then synaptic support, fails</text>
+
+    <rect x="380" y="40" width="320" height="72" rx="8" fill="none" stroke="var(--accent)" stroke-width="1.6"/>
+    <text x="396" y="64" font-size="13.5" font-weight="600" fill="var(--ink)">OPC · Spaas, Schepers</text>
+    <text x="396" y="80" font-size="11.5" fill="var(--ink)">the only source of new sheaths — arrested</text>
+    <text x="396" y="96" font-size="11.5" fill="var(--ink)">before it can myelinate anything</text>
+
+    <rect x="736" y="40" width="320" height="72" rx="8" fill="none" stroke="var(--line)" stroke-width="1.4"/>
+    <text x="752" y="64" font-size="13.5" font-weight="600" fill="var(--ink)">Synapse · Kandel 64</text>
+    <text x="752" y="80" font-size="11.5" fill="var(--ink)">where storage lives: lost with age and</text>
+    <text x="752" y="96" font-size="11.5" fill="var(--ink)">around plaques; consolidated in sleep</text>
+
+    <rect x="24" y="340" width="320" height="72" rx="8" fill="none" stroke="var(--line)" stroke-width="1.4"/>
+    <text x="40" y="364" font-size="13.5" font-weight="600" fill="var(--ink)">Axon · Kandel 50</text>
+    <text x="40" y="380" font-size="11.5" fill="var(--ink)">executes its own destruction — NMNAT2 falls,</text>
+    <text x="40" y="396" font-size="11.5" fill="var(--ink)">SARM1 degrades NAD, Ca²⁺ proteases finish</text>
+
+    <rect x="380" y="340" width="320" height="72" rx="8" fill="none" stroke="var(--line)" stroke-width="1.4"/>
+    <text x="396" y="364" font-size="13.5" font-weight="600" fill="var(--ink)">Microglia · Schepers, Spaas</text>
+    <text x="396" y="380" font-size="11.5" fill="var(--ink)">the driver: NO and ROS that arrest the OPC;</text>
+    <text x="396" y="396" font-size="11.5" fill="var(--ink)">also the only cells that clear CNS debris</text>
+
+    <rect x="736" y="340" width="320" height="72" rx="8" fill="none" stroke="var(--line)" stroke-width="1.4"/>
+    <text x="752" y="364" font-size="13.5" font-weight="600" fill="var(--ink)">Myelin sheath · Kandel 64, Spaas</text>
+    <text x="752" y="380" font-size="11.5" fill="var(--ink)">where conduction speed and synchrony live;</text>
+    <text x="752" y="396" font-size="11.5" fill="var(--ink)">fragments and thins with age</text>
+  </g>
+</svg>
+<p class="cap"><b>Diagram D2.</b> Four literatures, one unit: each intervention lands on a different part of it — PDE4B inhibition on the microglia, PDE4D inhibition on the OPC, exercise and diet on the oxidative load reaching both, sleep on the synapse — which is why their effects are not interchangeable even though they all end up measured as "memory".</p>
+</figure>
+
+<h3>Source figures that already carry the structure — with the role labels they lack</h3>
+
+<div class="figref">
+<h4>Kandel fig. 50–3 · The core pathway of axon degeneration</h4>
+<p>Notes section: <i>Axon self-destruction and the intrinsic growth programme</i>.</p>
+<ul>
+<li><b>NMNAT2</b> — the short-lived permission signal that transport must keep delivering</li>
+<li><b>SARM1</b> — the executioner, held off only while that signal arrives</li>
+<li><b>NAD</b> — the hostage: its level, not the cut itself, decides the axon's fate</li>
+<li><b>ATP low, Ca²⁺ high</b> — the energy crisis that licenses demolition</li>
+<li><b>Ca²⁺-dependent proteases</b> — the demolition crew</li>
+</ul>
+</div>
+
+<div class="figref">
+<h4>Kandel fig. 50–8 · Myelin and glial scar components that inhibit regeneration</h4>
+<p>Notes section: <i>Axon self-destruction and the intrinsic growth programme</i>.</p>
+<ul>
+<li><b>Nogo-A, MAG, OMgp</b> — brake ligands that are hidden inside intact myelin and exposed only when it breaks down</li>
+<li><b>NogoR, PirB</b> — the receivers on the growth cone</li>
+<li><b>p75</b> — the switch: the same neurotrophin receptor is converted from growth-promoting to growth-inhibiting by this association</li>
+<li><b>CSPG from reactive astrocytes, via PTPσ</b> — the scar's independent brake, with its own receptor</li>
+<li><b>RhoA → ROCK</b> — the convergence point where every brake above becomes one signal; this is why deleting any single inhibitor barely helps, and why the shared step is the attractive target</li>
+</ul>
+</div>
+
+<div class="figref">
+<h4>Spaas fig. 2 · ROS generation and antioxidant defence in OPCs</h4>
+<p>Notes section: <i>Why OPCs are the Achilles heel</i>.</p>
+<ul>
+<li><b>The pink dotted elements</b> — not a chemistry detail but the whole argument: every one of them is a defence that OPCs have <i>less</i> of than mature oligodendrocytes or astrocytes</li>
+<li><b>GPX1</b> — load-bearing twice over: the primary peroxidase, and the protector of catalase activity, so one weak link disables two defences</li>
+<li><b>The lipid-peroxidation branch on the left</b> — the escape route by which short-lived radicals become long-lived, diffusible RCS</li>
+<li><b>Read the figure as a ratio</b> — demand above, defence below: the mismatch, not either side alone, is the vulnerability</li>
+</ul>
+</div>
+
+<div class="figref">
+<h4>Spaas fig. 3 and table 1 · Mechanisms linking oxidative stress to the differentiation block</h4>
+<p>Notes sections: <i>DNA damage and repair</i>, <i>Epigenetic interference</i>, <i>Mitochondria and metabolic signalling</i>.</p>
+<ul>
+<li><b>The four compartments</b> — DNA damage, DNA repair, epigenetics, mitochondria and signalling — are four different ways of breaking one programme, not four separate diseases</li>
+<li><b>The "direct evidence" column of table 1</b> — the honest map of the argument: "+" marks what has been shown in OPCs, "±" marks what is inferred from other cells, and most of the mitochondrial and signalling rows are "±"</li>
+<li><b>The arrows between nucleus and mitochondrion</b> — ATP, acetyl-CoA, NAD⁺ and α-ketoglutarate are simultaneously metabolites and epigenetic substrates, so the two halves of the figure are one loop</li>
+</ul>
+</div>
+
+<div class="figref">
+<h4>Schepers fig. 5 · PDE4D isoform expression and CRISPR knockdown</h4>
+<p>Notes section: <i>PDE4D-selective inhibition</i>.</p>
+<ul>
+<li><b>Not an expression survey but the safety-window argument</b> — the isoforms that drive differentiation (PDE4D1/2, PDE4D6) are the ones the emetic trigger zone essentially lacks</li>
+<li><b>The area postrema column</b> — the constraint, not a control: it shows what must <i>not</i> be inhibited</li>
+<li><b>The CRISPR panel</b> — the necessity rung of the evidence ladder, needed because no isoform-selective inhibitor exists to test sufficiency directly</li>
+</ul>
+</div>
+
+<div class="figref">
+<h4>Schepers figs. 4 and 6 · Cuprizone and EAE</h4>
+<p>Notes sections: <i>PDE4D-selective inhibition</i>, <i>PDE4B-selective inhibition</i>.</p>
+<ul>
+<li><b>Fig. 4 is a ladder, not a panel set</b> — MBP⁺ area and CC1⁺ counts (molecule and cells), g-ratio and myelinated axon fraction (structure), VEP latency (conduction), object location task (behaviour)</li>
+<li><b>Fig. 6's washout and restart</b> — the design element that carries the finding: the ranking of the three compounds inverts between the acute and chronic phases</li>
+<li><b>Dose</b> — chosen far below the known memory-enhancing doses, so that the behavioural gain can be read as a consequence of remyelination rather than a direct cognitive effect</li>
+</ul>
+</div>
+
+<div class="figref">
+<h4>Kandel fig. 64–11 · APP processing and downstream tau aggregation</h4>
+<p>Notes section: <i>Aβ: a normal cleavage product</i>.</p>
+<ul>
+<li><b>α-secretase</b> — the route that forecloses the disease by cutting inside the Aβ sequence</li>
+<li><b>β-secretase (BACE1) then γ-secretase</b> — the committed route; presenilin is the catalytic component acting inside the membrane</li>
+<li><b>Aβ42</b> — the nucleator; the length difference, not the quantity alone, is what sets aggregation</li>
+<li><b>ApoE and clusterin</b> — aggregation brokers in the extracellular space</li>
+<li><b>Neprilysin, IDE, bulk flow, LRP1 and RAGE</b> — the whole right-hand side of the balance, where ApoE4 acts without changing production</li>
+<li><b>The arrow to tau</b> — the handover: this single arrow is the resolution of the amyloid-versus-tau dispute</li>
+</ul>
+</div>
+
+<div class="figref">
+<h4>Kandel fig. 64–16 · Biomarkers against the clinical course</h4>
+<p>Notes section: <i>Tau: Aβ instigates, tau executes</i>.</p>
+<ul>
+<li><b>The amyloid curve</b> — an early switch that saturates before symptoms: excellent for detection, useless for tracking</li>
+<li><b>The tau and neurodegeneration curves</b> — the progression clock</li>
+<li><b>The preclinical AD interval</b> — the only window in which a production-lowering drug could prevent rather than treat, which is why β-secretase inhibitors are trialled there</li>
+</ul>
+</div>
+
+<div class="figref">
+<h4>Kandel fig. 64–2 · Variation in age-related cognitive decline</h4>
+<p>Notes section: <i>Normal brain ageing</i>.</p>
+<ul>
+<li><b>Panel A, diverging trajectories</b> — the claim is variability, not decline: two people matched into their eighties then separate, which is what makes modifiable factors plausible</li>
+<li><b>Panel B, vocabulary flat while memory falls</b> — the claim is selectivity: the store is intact and the machinery that reaches it is not, which is the structural definition of fog</li>
+</ul>
+</div>
+
+<h2>5 · Why questions</h2>
+<ol class="why">
+<li>Two drugs raise the same second messenger in the same disease, yet one works only in the acute phase and the other only in the chronic phase. Why does that follow from where each drug acts rather than from how much cAMP each produces — and what would you have to observe for the ranking to reverse again?</li>
+<li>The OPC pool is not depleted in chronic MS lesions. Why does that single observation decide between cytoprotection, transplantation and pro-differentiation as the therapeutic aim — and what would have to be true instead for transplantation to become the right answer?</li>
+<li>ApoE4 raises Alzheimer risk substantially without changing how much Aβ is produced. Why is that compatible with the amyloid cascade rather than evidence against it, and which of the three balances in principle P1 does it identify as the target?</li>
+<li>Exercise raises ROS, and raised ROS blocks OPC differentiation. Why is exercise nevertheless protective, and what two properties would a pharmacological antioxidant need in order to reproduce its benefit rather than cancel it?</li>
+<li>Deleting SOCS3 and PTEN together regenerates axons better than deleting either alone. Why does the same reasoning predict that combining a PDE4D inhibitor with exercise should beat either alone — and under what condition would that prediction fail?</li>
+</ol>
+
+</div>
+</body>
+</html>
